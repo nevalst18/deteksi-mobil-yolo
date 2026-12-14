@@ -1,8 +1,8 @@
 """Deteksi dan Penghitungan Mobil dengan YOLOv8 (Streamlit).
 
 Model dilatih pada dataset CarDetectionYolov8 (5 kelas).
-Kelas 0 = mobil (angka utama). Nama kelas lain ISI SESUAI hasil pengecekan
-dataset di CLASS_NAMES di bawah.
+Kelas 0 = mobil (angka utama).
+ # Indeks dan nama kelas sesuai dataset CarDetectionYolov8.
 """
 import os
 from collections import Counter
